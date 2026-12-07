@@ -58,3 +58,6 @@ function countByStatus(orderList) {
 
     return result;
 }
+function ordersForCustomer(orderList, customerId) {
+    return orderList.filter(order => order.customerId === customerId);
+}
