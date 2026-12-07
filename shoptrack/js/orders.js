@@ -42,3 +42,19 @@ function calculateOrderTotal(order, list, customerList) {
         total: Math.round(total)
     };
 }
+function countByStatus(orderList) {
+    let result = {
+        pending: 0,
+        shipped: 0,
+        delivered: 0,
+        cancelled: 0
+    };
+
+    for (let order of orderList) {
+        if (result[order.status] !== undefined) {
+            result[order.status]++;
+        }
+    }
+
+    return result;
+}
