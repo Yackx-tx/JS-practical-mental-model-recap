@@ -76,3 +76,23 @@ function totalSpentByCustomer(orderList, list, customerList, customerId) {
 
     return totalSpent;
 }
+function bestCustomer(orderList, list, customerList) {
+    let best = null;
+    let highestSpent = 0;
+
+    for (let customer of customerList) {
+        let spent = totalSpentByCustomer(
+            orderList,
+            list,
+            customerList,
+            customer.id
+        );
+
+        if (spent > highestSpent) {
+            highestSpent = spent;
+            best = customer;
+        }
+    }
+
+    return best;
+}
