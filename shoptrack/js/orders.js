@@ -30,9 +30,9 @@ function calculateOrderTotal(order, list, customerList) {
         }
     }
 
-    let discountRate = getDiscountRate(order.customerId, customerList);
+    let dRate = getDiscountRate(order.customerId, customerList);
 
-    let discount = subtotal * discountRate;
+    let discount = subtotal * dRate;
 
     let total = subtotal - discount;
 
