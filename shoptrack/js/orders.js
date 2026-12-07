@@ -156,7 +156,7 @@ function generateOrderId(orderList) {
         }
     }
 
-    let nextNumber = highest + 1;
+    let nextNum = highest + 1;
 
-    return "O" + String(nextNumber).padStart(3, "0");
+    return "O" + String(nextNum).padStart(3, "0");
 }
