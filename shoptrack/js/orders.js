@@ -100,7 +100,7 @@ function mostSoldProduct(orderList, list) {
     let sales = {};
 
     for (let order of orderList) {
-        if (order.status === "cancelled") {
+        if (order.status === "cancel") {
             continue;
         }
 
