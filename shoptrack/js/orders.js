@@ -160,3 +160,16 @@ function generateOrderId(orderList) {
 
     return "O" + String(nextNum).padStart(3, "0");
 }
+function randomPromoCode(length) {
+    let characters = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+    let code = "";
+
+    for (let i = 0; i < length; i++) {
+        let randomIndex = Math.floor(Math.random() * characters.length);
+
+        code += characters[randomIndex];
+    }
+
+    return code;
+}
