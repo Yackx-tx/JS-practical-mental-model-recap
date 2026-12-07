@@ -125,3 +125,14 @@ function mostSoldProduct(orderList, list) {
 
     return list.find(product => product.id === bestProductId) || null;
 }
+function todayString() {
+    let today = new Date();
+
+    let year = today.getFullYear();
+
+    let month = String(today.getMonth() + 1).padStart(2, "0");
+
+    let day = String(today.getDate()).padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+}
