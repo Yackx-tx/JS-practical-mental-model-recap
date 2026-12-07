@@ -61,3 +61,18 @@ function countByStatus(orderList) {
 function ordersForCustomer(orderList, customerId) {
     return orderList.filter(order => order.customerId === customerId);
 }
+function totalSpentByCustomer(orderList, list, customerList, customerId) {
+    let deliveredOrders = orderList.filter(order =>
+        order.customerId === customerId && order.status === "delivered"
+    );
+
+    let totalSpent = 0;
+
+    for (let order of deliveredOrders) {
+        let result = calculateOrderTotal(order, list, customerList);
+
+        totalSpent += result.total;
+    }
+
+    return totalSpent;
+}
