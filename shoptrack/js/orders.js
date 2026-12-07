@@ -136,3 +136,12 @@ function todayString() {
 
     return `${year}-${month}-${day}`;
 }
+function daysSince(dateString) {
+    let givenDate = new Date(dateString);
+
+    let today = new Date();
+
+    let difference = today - givenDate;
+
+    return Math.floor(difference / 86400000);
+}
