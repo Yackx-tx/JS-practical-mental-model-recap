@@ -96,3 +96,32 @@ function bestCustomer(orderList, list, customerList) {
 
     return best;
 }
+function mostSoldProduct(orderList, list) {
+    let sales = {};
+
+    for (let order of orderList) {
+        if (order.status === "cancelled") {
+            continue;
+        }
+
+        for (let item of order.items) {
+            if (!sales[item.productId]) {
+                sales[item.productId] = 0;
+            }
+
+            sales[item.productId] += item.qty;
+        }
+    }
+
+    let bestProductId = null;
+    let highestQty = 0;
+
+    for (let productId in sales) {
+        if (sales[productId] > highestQty) {
+            highestQty = sales[productId];
+            bestProductId = productId;
+        }
+    }
+
+    return list.find(product => product.id === bestProductId) || null;
+}
