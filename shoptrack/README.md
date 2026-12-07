@@ -6,3 +6,4 @@ console.log(10 =="10")// 10- number and "10"- is a string
 
  === is regarded as strict equality operator
  It checks if the two value is both similar in value and data type
+ i.e:console.log(5 === 5);       // true
