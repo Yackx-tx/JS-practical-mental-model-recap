@@ -3,3 +3,6 @@
 For example: Comparing a number and a string
 console.log(10 =="10")// 10- number and "10"- is a string
  output: true
+
+ === is regarded as strict equality operator
+ It checks if the two value is both similar in value and data type
