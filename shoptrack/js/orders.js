@@ -145,3 +145,18 @@ function daysSince(dateString) {
 
     return Math.floor(difference / 86400000);
 }
+function generateOrderId(orderList) {
+    let highest = 0;
+
+    for (let order of orderList) {
+        let number = parseInt(order.id.slice(1));
+
+        if (number > highest) {
+            highest = number;
+        }
+    }
+
+    let nextNumber = highest + 1;
+
+    return "O" + String(nextNumber).padStart(3, "0");
+}
