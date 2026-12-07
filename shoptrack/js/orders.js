@@ -149,10 +149,10 @@ function generateOrderId(orderList) {
     let highest = 0;
 
     for (let order of orderList) {
-        let number = parseInt(order.id.slice(1));
+        let num = parseInt(order.id.slice(1));
 
-        if (number > highest) {
-            highest = number;
+        if (num > highest) {
+            highest = num;
         }
     }
 
